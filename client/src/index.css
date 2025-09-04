@@ -8,65 +8,177 @@
 
 body {
   margin: 0;
-  font-family: "Open Sans", sans-serif;
+  font-family: "Comic Sans MS", "Trebuchet MS", cursive;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  background-color: #1a1a2e;
 }
 
-/* Gradient Backgrounds */
+/* Gradient Backgrounds - Yellow Crypto Bro Theme */
 .gradient-bg-welcome {
-  background-color: #0d1421;
-  background-image: 
-    radial-gradient(at 0% 0%, hsla(253, 16%, 7%, 1) 0, transparent 50%), 
-    radial-gradient(at 50% 0%, hsla(225, 39%, 30%, 1) 0, transparent 50%), 
-    radial-gradient(at 100% 0%, hsla(339, 49%, 30%, 1) 0, transparent 50%);
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 25%, #0f3460 50%, #533483 75%, #e94560 100%);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
 }
 
 .gradient-bg-services {
-  background-color: #0d1421;
-  background-image: 
-    radial-gradient(at 0% 100%, hsla(253, 16%, 7%, 1) 0, transparent 50%), 
-    radial-gradient(at 50% 100%, hsla(225, 39%, 25%, 1) 0, transparent 50%);
+  background: linear-gradient(45deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  background-size: 400% 400%;
+  animation: gradientShift 20s ease infinite;
 }
 
 .gradient-bg-transactions {
-  background-color: #0d1421;
-  background-image: 
-    radial-gradient(at 0% 0%, hsla(253, 16%, 7%, 1) 0, transparent 50%), 
-    radial-gradient(at 50% 100%, hsla(225, 39%, 25%, 1) 0, transparent 50%);
+  background: linear-gradient(225deg, #0f3460 0%, #16213e 50%, #1a1a2e 100%);
+  background-size: 400% 400%;
+  animation: gradientShift 25s ease infinite;
 }
 
 .gradient-bg-footer {
-  background-color: #0d1421;
-  background-image: 
-    radial-gradient(at 0% 100%, hsla(253, 16%, 7%, 1) 0, transparent 50%), 
-    radial-gradient(at 50% 0%, hsla(225, 39%, 25%, 1) 0, transparent 50%);
+  background: linear-gradient(180deg, #1a1a2e 0%, #16213e 100%);
 }
 
-/* Custom Ethereum Card Gradient */
-.ethereum-card {
-  background-color: #a099ff;
-  background-image: 
-    linear-gradient(158deg, #a099ff 0%, #7c3aed 50%, #ec4899 100%);
-  border-radius: 1rem;
-  padding: 1rem;
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
 }
 
-/* Blue Gradient Button */
-.blue-glassmorphism {
-  background: rgb(39, 51, 89, 0.4);
-  border-radius: 16px;
-  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
-  backdrop-filter: blur(5px);
-  -webkit-backdrop-filter: blur(5px);
-  border: 1px solid rgba(0, 0, 0, 0.3);
+/* Custom Crypto Card Gradient - Yellow Theme */
+.crypto-card {
+  background: linear-gradient(135deg, #ffd700 0%, #ffb347 50%, #ff6b35 100%);
+  border-radius: 20px;
+  padding: 1.5rem;
+  box-shadow: 0 20px 40px rgba(255, 215, 0, 0.3);
+  border: 3px solid #ffd700;
+  animation: cardGlow 3s ease-in-out infinite alternate;
 }
 
-/* White Glassmorphism */
-.white-glassmorphism {
-  background: rgba(255, 255, 255, 0.05);
-  border-radius: 16px;
-  backdrop-filter: blur(5px);
-  -webkit-backdrop-filter: blur(5px);
-  border: 1px solid rgba(255, 255, 255, 0.2);
+@keyframes cardGlow {
+  from { box-shadow: 0 20px 40px rgba(255, 215, 0, 0.3); }
+  to { box-shadow: 0 20px 60px rgba(255, 215, 0, 0.6); }
+}
+
+/* Yellow Glassmorphism */
+.yellow-glassmorphism {
+  background: rgba(255, 215, 0, 0.1);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(255, 215, 0, 0.2);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 215, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.yellow-glassmorphism:hover {
+  background: rgba(255, 215, 0, 0.15);
+  border: 2px solid rgba(255, 215, 0, 0.5);
+  transform: translateY(-5px);
+}
+
+/* Dark Glassmorphism */
+.dark-glassmorphism {
+  background: rgba(26, 26, 46, 0.8);
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 215, 0, 0.2);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+/* Text Gradient - Yellow Crypto Bro */
+.text-gradient {
+  background: linear-gradient(90deg, #ffd700 0%, #ffb347 50%, #ff6b35 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 900;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Crypto Bro Button */
+.crypto-button {
+  background: linear-gradient(135deg, #ffd700 0%, #ffb347 100%);
+  border: none;
+  border-radius: 50px;
+  padding: 12px 30px;
+  font-weight: 900;
+  font-size: 16px;
+  color: #1a1a2e;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 25px rgba(255, 215, 0, 0.4);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.crypto-button:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 15px 35px rgba(255, 215, 0, 0.6);
+  background: linear-gradient(135deg, #ffb347 0%, #ffd700 100%);
+}
+
+.crypto-button:active {
+  transform: translateY(-1px) scale(1.02);
+}
+
+/* Feature Card */
+.feature-card {
+  background: rgba(255, 215, 0, 0.1);
+  border: 2px solid #ffd700;
+  border-radius: 15px;
+  padding: 15px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.feature-card:hover {
+  background: rgba(255, 215, 0, 0.2);
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(255, 215, 0, 0.3);
+}
+
+/* Input Styling */
+.crypto-input {
+  background: rgba(26, 26, 46, 0.8);
+  border: 2px solid rgba(255, 215, 0, 0.3);
+  border-radius: 15px;
+  padding: 15px;
+  color: #ffd700;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.crypto-input:focus {
+  outline: none;
+  border-color: #ffd700;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+  background: rgba(26, 26, 46, 0.9);
+}
+
+.crypto-input::placeholder {
+  color: rgba(255, 215, 0, 0.6);
+  font-weight: 500;
+}
+
+/* Bounce Animation */
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+  40% { transform: translateY(-10px); }
+  60% { transform: translateY(-5px); }
+}
+
+.bounce-animation {
+  animation: bounce 2s infinite;
+}
+
+/* Pulse Animation */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.pulse-animation {
+  animation: pulse 2s infinite;
 }
